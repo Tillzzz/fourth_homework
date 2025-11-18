@@ -1,0 +1,34 @@
+[
+  {
+    "user_id": "1111",
+    "username": "John",
+    "address": {
+      "city": "New York",
+      "street": "New Str.",
+      "apartment": "22"
+    },
+    "items": [
+      {
+        "name": "Wheels",
+        "price": 300.0,
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "user_id": "2222",
+    "username": "Andy",
+    "address": {
+      "city": "New York",
+      "street": "New Str.",
+      "apartment": "33"
+    },
+    "items": [
+      {
+        "name": "Wheels",
+        "price": 500.0,
+        "quantity": 8
+      }
+    ]
+  }
+]
